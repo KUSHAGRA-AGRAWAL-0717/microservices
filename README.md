@@ -315,5 +315,6 @@ It is ideal for:
 - Distributed Systems learning
 
 The focus of this project is not just feature implementation, but building a system that is scalable, resilient, and production-ready.
+<img width="863" height="647" alt="image" src="https://github.com/user-attachments/assets/11a4f92b-dcb2-4140-a65a-59c05de9aca9" />
+<img width="1505" height="397" alt="image" src="https://github.com/user-attachments/assets/436f7577-883d-48ca-acc6-9078b2d4bd1d" />
 
-<img width="1863" height="997" alt="image" src="https://github.com/user-attachments/assets/dd33a6eb-8428-4ffc-88ac-270a372eacf5" />
